@@ -48,3 +48,4 @@ target/
 target_cargo/
 test_snapshots/
 scratch_commit.ps1
+deploy_testnet.ps1
