@@ -43,6 +43,8 @@ next-env.d.ts
 /src/generated/prisma
 
 # rust target
-/contracts/target
-/.target-cargo
-/target
+target/
+.target-cargo/
+target_cargo/
+test_snapshots/
+scratch_commit.ps1
