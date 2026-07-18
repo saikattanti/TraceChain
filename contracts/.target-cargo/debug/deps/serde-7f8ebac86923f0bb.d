@@ -1,0 +1,14 @@
+D:\Projects\Rise-In\TraceChain\contracts\.target-cargo\debug\deps\serde-7f8ebac86923f0bb.d: C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs D:\Projects\Rise-In\TraceChain\contracts\.target-cargo\debug\build\serde-9b76ea22f6fba3a5\out/private.rs
+
+D:\Projects\Rise-In\TraceChain\contracts\.target-cargo\debug\deps\libserde-7f8ebac86923f0bb.rlib: C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs D:\Projects\Rise-In\TraceChain\contracts\.target-cargo\debug\build\serde-9b76ea22f6fba3a5\out/private.rs
+
+D:\Projects\Rise-In\TraceChain\contracts\.target-cargo\debug\deps\libserde-7f8ebac86923f0bb.rmeta: C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs D:\Projects\Rise-In\TraceChain\contracts\.target-cargo\debug\build\serde-9b76ea22f6fba3a5\out/private.rs
+
+C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\lib.rs:
+C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\integer128.rs:
+C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\mod.rs:
+C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\de.rs:
+C:\Users\saika\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.228\src\private\ser.rs:
+D:\Projects\Rise-In\TraceChain\contracts\.target-cargo\debug\build\serde-9b76ea22f6fba3a5\out/private.rs:
+
+# env-dep:OUT_DIR=D:\\Projects\\Rise-In\\TraceChain\\contracts\\.target-cargo\\debug\\build\\serde-9b76ea22f6fba3a5\\out
